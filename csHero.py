@@ -12,8 +12,9 @@ accomplishments = "Accomplishments:"
 
 def csHero():
     print("\n")
-    print(myname + "\n")
-    print(date + "\n")
+    print("Created by: " + myname + "\n")
+    print(name)
+    print(date)
     print(accomplishments + "\n")
     print("   Alan Kay was a pioneer in the field of object oriented programming.")
     print("   His early work at Xerox PARC paved the way for graphical user interfaces.")
