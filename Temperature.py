@@ -14,7 +14,7 @@ romer = 0
 
 def temperature():
     print("\n" + header + "\n")
-    userDegrees = input("Enter the degrees in Fahrenheit: ")
+    userDegrees = float(input("Enter the degrees in Fahrenheit: "))
     userMeasure = input("Enter the type of measurement(c, k, d, r): ")
     try:
         degrees = float(userDegrees)
