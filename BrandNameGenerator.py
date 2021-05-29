@@ -23,7 +23,7 @@ def generator():
     i = 1
     while i < random.randint(7, 11):
         if i % 2 == 0:
-            #   Possibly use an array to contain the word
+            #   Possibly use an array to contain the word or whateva
             print(random.choice(validVowels),)
         else:
             print(random.choice(validConsonants),)
