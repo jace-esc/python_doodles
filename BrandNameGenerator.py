@@ -36,7 +36,7 @@ def generator():
 #        print(word[i], end = "")
 #        i = i + 1
 
-
+print("Jason Escalante - BrandNameGenerator")
 generator()
 
 # Testing Random:
