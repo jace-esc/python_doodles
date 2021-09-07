@@ -1,5 +1,5 @@
-#Objective: print out CS Hero & Bio
-#Variables: Strings
+#   Objective: print out CS Hero & Bio
+#   Variables: Strings(myname,name, date, accomplishments)
 #   myname
 #   name
 #   date

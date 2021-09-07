@@ -1,9 +1,9 @@
-# PersonTest - Jason Escalante
+#   PersonTest - Jason Escalante
 
-# Robin Doe born 12/1/1999 age 20 adult X
-# Pat Smith born 11/3/2002 age 18 adult
-# Tyler Williams born 11/25/2002 age 17 minor
-# Alex Park born 10/1/2019 age 1 minor
+#   Robin Doe born 12/1/1999 age 20 adult X
+#   Pat Smith born 11/3/2002 age 18 adult
+#   Tyler Williams born 11/25/2002 age 17 minor
+#   Alex Park born 10/1/2019 age 1 minor
 
 class Person:
 

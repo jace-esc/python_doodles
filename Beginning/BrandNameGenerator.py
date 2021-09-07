@@ -1,15 +1,15 @@
-# Randomly Generate Brand Name
-# Instructions:
-# *  It must have at least 7 letters but no more than 11.
-# *  The letters at odd positions (1, 3, 5, ...) must be consonants (bcdfghjklmnprstvwxz).
-# *  The letters at even positions (2, 4, 6, ...) must be vowels (aeiou).
-# *  The letters ‘Q’ and ‘Y’ did not “resonate positively” with the focus group and must be omitted.
-# *  EXTRA CREDIT: Capitalize the first letter of the drug name (5 pts)
-# Variables:
-# *  Strings: none
-# *  Int/Float: i
-# *  Lists: validVowels, validConsonants
-# *  Imports: random
+#   Randomly Generate Brand Name
+#   Instructions:
+#       It must have at least 7 letters but no more than 11.
+#       The letters at odd positions (1, 3, 5, ...) must be consonants (bcdfghjklmnprstvwxz).
+#       The letters at even positions (2, 4, 6, ...) must be vowels (aeiou).
+#       The letters ‘Q’ and ‘Y’ did not “resonate positively” with the focus group and must be omitted.
+#           EXTRA CREDIT: Capitalize the first letter of the drug name (5 pts)
+#   Variables:
+#   Strings: none
+#   Int/Float: i
+#   Lists: validVowels, validConsonants
+#   Imports: random
 
 import random
 

@@ -1,5 +1,5 @@
-#Prompt user to input temperature and output diagnosis in response
-#Variables: String header, int userTemp
+#   Prompt user to input temperature and output diagnosis in response
+#   Variables: String header, int userTemp
 
 import sys
 

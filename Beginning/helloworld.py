@@ -6,6 +6,6 @@ def wordStuff():
         print(letter)
 
 
-# second attempt
+# 2nd attempt
 
 wordStuff()

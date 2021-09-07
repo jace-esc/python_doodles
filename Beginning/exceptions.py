@@ -1,4 +1,4 @@
-#Purpose figure out exceptions
+#   Purpose figure out exceptions
 
 def value_error():
     try:
@@ -13,7 +13,7 @@ def zero_error():
     except ZeroDivisionError:
         print("Oops you CAN'T DIVIDE BY 0")
 
-#Develop Error Selection Process
+#   Develop Error Selection Process
 
 value_error()
 
