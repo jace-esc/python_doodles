@@ -11,7 +11,7 @@ try:
     arr2 = np.array(digits)
 
     products = np.multiply(arr1, arr2)
-    print(f"WeightxDigits: {products}")
+    print(f"Weight x Digits: {products}")
 
     final_products = []
 
