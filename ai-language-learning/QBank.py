@@ -1,5 +1,6 @@
 import random
 
+# hermes -c "Google Drive Access Setup"
 
 def simple_loader():
     prep_list = ["How was your day?", "Where is the nearest bathroom?", "What is your name?", "Where are you from?"
