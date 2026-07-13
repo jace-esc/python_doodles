@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+.env
+pending.json
+state.json
+history.jsonl
