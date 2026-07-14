@@ -1,6 +1,7 @@
 import email
 import imaplib
 import os
+import re
 import smtplib
 from email.header import decode_header
 from email.mime.text import MIMEText
@@ -50,6 +51,23 @@ def _decode(value):
     return "".join(out)
 
 
+QUOTE_MARKER = re.compile(r"\r?\n\s*On .{0,120}\bwrote:\s*\r?\n", re.IGNORECASE)
+
+
+def _strip_quoted_reply(body):
+    """Cut off the quoted original message that email clients append below a reply."""
+    match = QUOTE_MARKER.search(body)
+    if match:
+        return body[: match.start()].strip()
+    lines = body.splitlines()
+    trimmed = []
+    for line in lines:
+        if line.strip().startswith(">"):
+            break
+        trimmed.append(line)
+    return "\n".join(trimmed).strip()
+
+
 def _extract_body(msg):
     if msg.is_multipart():
         for part in msg.walk():
@@ -94,5 +112,5 @@ def find_reply(in_reply_to_message_id, mailbox="INBOX"):
             "from": _decode(msg.get("From")),
             "subject": _decode(msg.get("Subject")),
             "date": msg.get("Date"),
-            "body": _extract_body(msg).strip(),
+            "body": _strip_quoted_reply(_extract_body(msg)),
         }

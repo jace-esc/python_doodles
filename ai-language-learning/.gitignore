@@ -4,3 +4,4 @@ __pycache__/
 pending.json
 state.json
 history.jsonl
+cron.log
