@@ -4,6 +4,7 @@ from pathlib import Path
 
 from email_client import EMAIL_ADDRESS, send_email
 from QBank import QBank
+from workout import todays_workout
 
 BASE_DIR = Path(__file__).parent
 PENDING_PATH = BASE_DIR / "pending.json"
@@ -22,7 +23,9 @@ def build_body(prompt):
         f"Today's Spanish practice ({label}):\n\n"
         f"    {prompt['prompt']}\n\n"
         "Reply directly to this email with your answer and it'll be graded "
-        "automatically."
+        "automatically.\n\n"
+        "---\n\n"
+        f"Today's workout:\n\n{todays_workout()}"
     )
 
 
