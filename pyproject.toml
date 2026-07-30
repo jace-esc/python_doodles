@@ -1,0 +1,21 @@
+[project]
+name = "python-doodles"
+version = "0.1.0"
+description = "Add your description here"
+authors = [
+    { name = "locket-hub", email = "84401976+locket-hub@users.noreply.github.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "google-genai==2.11.0",
+    "numpy>=2.4",
+    "requests==2.34.2",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel==7.3.0",
+]
+
+[tool.uv]
+package = false
