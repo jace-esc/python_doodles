@@ -23,3 +23,11 @@ U, S, Vh = np.linalg.svd(for_svd, full_matrices=False, compute_uv=True)
 print(U.shape)
 print(S.shape)
 print(Vh.shape)
+
+S_diagonal = np.diag(S)
+print(S_diagonal.shape) 
+
+matrix_reconstruct = U @ S_diagonal @ Vh
+matrix_reconstruct = np.clip(matrix_reconstruct, 0, 255).astype(np.uint8)
+reconstructed_img = Image.fromarray(matrix_reconstruct)
+reconstructed_img.show()
