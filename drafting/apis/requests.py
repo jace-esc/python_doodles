@@ -4,8 +4,8 @@ import requests
 I AM !!!!
 """
 # Not a first name still I AM!
-first_name = "I AM"
-last_name = """
+first_name: str = "I AM"
+last_name: str = """
 EBBELAAR !!!
 """
 full_name = first_name + last_name
@@ -17,7 +17,7 @@ print(dashes)
 print(len(dashes))
 
 
-total_lie_margin = 10 - 7
+total_lie_margin: int = 10 - 7
 age = input("What is your age? ")
 actual_age = int(age) - total_lie_margin
 
